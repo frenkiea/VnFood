@@ -1,0 +1,10 @@
+data/
+*.pt
+*.pth
+*.zip
+runs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
